@@ -1,0 +1,12 @@
+[
+  {
+    "id": "cam_0_4110",
+    "name": "Webcam 0",
+    "source": 0
+  },
+  {
+    "id": "cam_1_4446",
+    "name": "Main",
+    "source": "192.168.2.20"
+  }
+]
